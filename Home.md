@@ -1,6 +1,6 @@
 # UoM COMP90054 Contest Project
 
-1. [Home and Introduction]()
+1. [Home and Introduction(Unfinished)]()
 2. [Design Choices (Offense/Defense)](Design-Choices)
    
     2.1 [Approach One: A star Search](https://github.com/COMP90054-classroom/contest-tang/wiki/AI-Method-1-A-Star-Search)
