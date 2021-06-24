@@ -29,9 +29,9 @@ We may have multiple goals and we just need to achieve one of them as quickly as
 
 We first considered the strategy of a dedicated defender and a dedicated attacker for the game. However, we found such allocation could be inefficient, especially when our defender could not detect the invader. Therefore, we formulated a strategy shown in the picture below.
 
-![A Star Attacker Strategy](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/AStarAttackerStrategy.png)
+![A Star Attacker Strategy](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/AStarAttackerStrategy.png)
 
-![A Star Attacker Strategy text](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/AStarAttackerText.png)
+![A Star Attacker Strategy text](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/AStarAttackerText.png)
 
 One particularly important parameter to consider is how many food dots to eat before going back home. If the number is set too low, the agents may waste a lot of moves going between the home area and the enemy's food dots. The waste of moves can be magnified near the end of the game where the food left to eat are far from the middle line. If the number is set too high, it will be more likely for our agent to be eaten by the enemy defender.
 
@@ -42,9 +42,9 @@ To eat the food in the enemy's area more efficiently, a partition of the enemy's
 Instead of a clear split the responsibility of attack and defence, both of the agents take eating the food in the enemy's area as their top priority. At the beginning of the game, they will only perform defence duties when they are on their way to the enemy's area and found an enemy.
 
 
-![A Star Defence Strategy](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/AStarDefenceStrategy.png)
+![A Star Defence Strategy](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/AStarDefenceStrategy.png)
 
-![A Star Defence Strategy text](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/AStarDefenderText.png.png)
+![A Star Defence Strategy text](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/AStarDefenderText.png.png)
 
 The defence duties are also performed when our Pacmans have been eaten by an enemy ghost. On the way back to the enemy's area, our agent will count the number of our food to defend. A loss of our food indicates there is some invader(s) and we need to eliminate them. However, the enemy's exact location is not always obtainable. If we do not know where the enemy is, a possible good spot to explore is the lost food dot. Due to the long distance between our current location and the lost food, it is highly likely that the enemy has run away from the food so we may not find the enemy by the time we arrive the lost food spot. Therefore, we set a limit of attempts to chase enemy invader by food lost to 3. If the limit has been reached, meaning that we are decreasingly likely to find the invader, we can give up the defence and become an attacker with a probability considering the number of food eaten by the enemy and the total number of food we need to defend.
 

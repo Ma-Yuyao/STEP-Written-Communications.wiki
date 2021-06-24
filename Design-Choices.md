@@ -27,7 +27,7 @@ The strategy should consider avoiding the problem of getting into dead ends. In 
 
     *Note: The term 'dead ends' used here represents the areas circled by red and blue rectangles in the following figure*
 
-    ![dead-end](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/Dead-end.jpg)
+    ![dead-end](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/Dead-end.jpg)
 
 
 ## Offence

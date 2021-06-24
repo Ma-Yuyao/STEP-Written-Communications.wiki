@@ -25,7 +25,7 @@ At last, we choose the second approach [Approximate Q learning](Evolution#fourth
     
     **Ranking top-x% of our design and other 4 staff teams:**
 
-    ![Top-x for A star](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/Ranking-Topx-for-AStar.png)
+    ![Top-x for A star](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/Ranking-Topx-for-AStar.png)
 
     **The number of ranking higher than different staff teams**
     | Staff team | Counts | Percentage |
@@ -43,7 +43,7 @@ At last, we choose the second approach [Approximate Q learning](Evolution#fourth
     
     **Ranking top-x of our design and other 4 staff teams:**
 
-    ![Top-x for Approximate Q leanring](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/Ranking-Topx-for-Approximate-QLearning.png)
+    ![Top-x for Approximate Q leanring](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/Ranking-Topx-for-Approximate-QLearning.png)
 
     **The number of ranking higher than different staff teams**
     | Staff team | Counts | Percentage |
@@ -61,7 +61,7 @@ At last, we choose the second approach [Approximate Q learning](Evolution#fourth
     
     **Ranking top-x of our design and other 4 staff teams:**
 
-    ![Top-x for A Star and Approximate Q leanring](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/Ranking-Topx-for-AStar-and-Approximate-QLearning.png)
+    ![Top-x for A Star and Approximate Q leanring](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/Ranking-Topx-for-AStar-and-Approximate-QLearning.png)
 
     **The number of ranking higher than different staff teams**
     | Staff team | Counts | Percentage |
@@ -91,7 +91,7 @@ At last, we choose the second approach [Approximate Q learning](Evolution#fourth
 
 **Position Progress Diagram** is shown below:
 
-![Position-Progress.jpg](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/Position-Progress.jpg)
+![Position-Progress.jpg](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/Position-Progress.jpg)
 
 According to the data shown above, it can be seen that our final design --- **Approximate Q learning** achieves the best results. In 14 games, the probability of ranking better than staff-team-medium and staff-team-basic is 100%. The probability of ranking better than staff-team-top is 42.8%. 
 

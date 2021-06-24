@@ -103,7 +103,7 @@ We can not keep improving our agent without a stronger opponent for the training
 ### Future improvements 
 - We found that our dead end detection method worked well overall but it ignored dead end in certain shape. In the default layout, the dead end shown in the picture below has not been identified.
   
-  ![DeadEndIgnored](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/DeadEndIgnored.png)
+  ![DeadEndIgnored](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/DeadEndIgnored.png)
   
   If a dead end has not been detected, the agent may rush into it when it is chasing by an enemy defender. 
   

@@ -37,12 +37,12 @@ Date: October 1st.
 ### Demo
 *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.*
 
-![Demo 1](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.1-Astar-Demo.gif)
+![Demo 1](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.1-Astar-Demo.gif)
 
 
 #### Competition results: Position - 10/20 | Percentile - 50%
 
-![Result](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.1-result-short.png)
+![Result](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.1-result-short.png)
 
 #### Strategy summary
 - Only use A Star algorithm to find the shortest path to the specific goal.
@@ -59,7 +59,7 @@ Date: October 1st.
 1. Our Pacman sometimes ran into the enemy. The logic to escape from a defender on enemy’s side is problematic.
    
    *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>. Our agent ran into an enemy defender **in the lower part of the blue area**.*
-    ![Issue 1](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.1-Q1.gif)
+    ![Issue 1](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.1-Q1.gif)
     
     Possible reasons:
     - The position of the enemy defender is erroneous.
@@ -68,7 +68,7 @@ Date: October 1st.
 2. Our attacker hovers around the border.
    
    *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.*
-    ![Issue 2](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.1-Q2.gif)
+    ![Issue 2](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.1-Q2.gif)
     
     Possible reasons:
 
@@ -90,11 +90,11 @@ Date: October 9th.
 ### Demo
 *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.*
 
-![Demo 2](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.9-AstarandQ-Demo.gif)
+![Demo 2](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.9-AstarandQ-Demo.gif)
 
 #### Competition results: Position - 33/55 | Percentile - 60%
 
-![Result](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.9-result-short.png)
+![Result](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.9-result-short.png)
 
 #### Strategy summary
 - Combine both A star and Approximate Q learning algorithms
@@ -114,14 +114,14 @@ Date: October 9th.
 1. The chosen entry to the enemy area should be optimised. The enemy defender may patrol on the border and our attacker cannot enter the enemy's area. As shown in the animation below, our attacker stubbornly attempts to enter the enemy’s area multiple times.
    
    *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.
-    ![Issue 3](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.9-Q1.gif)
+    ![Issue 3](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.9-Q1.gif)
     
     Possible reasons:
     - Our Approximate Q learning algorithm has included a feature to accommodate this issue. It is believed that the weight for this feature is not big enough to let the agent choose another path to enter the enemy's area when the enemy defender is nearby.
 
 2. Our attacker goes into the dead end and is bound to be eaten if followed closely by enemy defender. 
    *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>. As shown in the animation below. Our attacker (<font color=red>red</font>), goes into a deadend while escaping from the enemy.*
-    ![Issue 2](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.9-Q2.gif)
+    ![Issue 2](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.9-Q2.gif)
     
     Possible reasons:
     - Our deadend detection is problematic so the entry to the deadend has not been added to the list of deadends.
@@ -140,11 +140,11 @@ Date: October 12th.
 ### Demo
 *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.*
 
-![Demo 3](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.9-AstarandQ-Demo.gif)
+![Demo 3](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.9-AstarandQ-Demo.gif)
 
 #### Competition results: Position - 60/81 | Percentile - 74%
 
-![Result](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.12-result.png)
+![Result](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.12-result.png)
 
 #### Strategy summary
 - Combine both A Star and Approximate Q leanring algorithms
@@ -162,14 +162,14 @@ Date: October 12th.
 1. Our attacker hovers and circles with the enemy defenders near the midline.
    
    *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.
-    ![Issue 3](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.12-Q1.gif)
+    ![Issue 3](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.12-Q1.gif)
     
     Possible reasons:
     - The function of reselecting the entrance when the enemy's defense is blocked in the midline has BUGs and does not play its due effect.
 
 2. Our attacker sometimes crashes into the enemy defense when preparing to cross the midline and enter the enemy area.
    *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.*
-    ![Issue 2](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.12-Q2.gif)
+    ![Issue 2](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.12-Q2.gif)
     
     Possible reasons:
     - The possible reasons are the same as for issue 1.
@@ -189,11 +189,11 @@ Date: October 21st.
 ### Demo
 *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.*
 
-![Demo 3](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.25-Qlearning-Demo.gif)
+![Demo 3](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.25-Qlearning-Demo.gif)
 
 #### Competition results: Position - 50/89 | Percentile - 56%
 
-![Result](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/10.25-result.png)
+![Result](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/10.25-result.png)
 
 #### Strategy summary
 - Only use Approximate Q learning.
@@ -221,7 +221,7 @@ The approximate Q learning algorithm is more generally applicable to different l
     
     *For example, as shown in the figure below, there are 2 dead-end foods 2 and 3 circled in red. The entrance of the dead-end area is defined as the position where 1 is located. Then the dead-end depth of food 2 is the distance from the dead-end entrance(1's position), namely 5. Similarly, the dead-end depth of food 1 is 6.*
 
-    ![dead-end-depth](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/img/Dead-end-depth.png)
+    ![dead-end-depth](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/main/img/Dead-end-depth.png)
    
     Possible reasons:
 
