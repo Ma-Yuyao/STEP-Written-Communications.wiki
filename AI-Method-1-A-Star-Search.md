@@ -72,3 +72,5 @@ We found that sometimes our agent may wander around the middle line and does not
 
 - We need to consider dead ends in while eating food dots. We found our attackers sometimes eat the dots in the dead end and can be easily eaten by enemy defenders.
 [Back to top](#table-of-contents)
+
+Next chapter: [AI Method 2 - Approximate Q_Learning](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-2-Approximate-Q_Learning)

@@ -18,3 +18,5 @@ In terms of knowledge, we have practiced how to model a game and choose an appro
 In terms of teamwork, we have learned how to allocate tasks and collaborate efficiently.
 
 All in all, this interesting project brings us many insights and experiences.  These all will become our precious memories.
+
+Next chapter: [Conclusions and Reflections](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/Conclusions-and-Reflections)

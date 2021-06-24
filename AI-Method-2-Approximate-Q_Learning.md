@@ -111,3 +111,5 @@ We can not keep improving our agent without a stronger opponent for the training
 
 - It still takes a long time to converge to the optimal policy even if we have reshaped the reward. We can shape more reward to encourage intended behaviours or penalise unintended behaviours. For example, we find our agent does not strictly follow the shortest path when going back home. We can penalise the agent if it deviates from the optimal path found by heuristic search algorithms like A star search. 
 [Back to top](#table-of-contents)
+
+Next chapter: [Evolution and Experiments](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/Evolution)

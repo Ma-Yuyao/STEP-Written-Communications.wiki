@@ -37,18 +37,21 @@ The strategy should consider avoiding the problem of getting into dead ends. In 
 
 - Following the shortest path can be risky. For example, if we choose the shortest path to go back home, the path can also be estimated by our opponent.
 
-<!-- The implementation of our offence agents (attackers) can be found in the following link:
+The implementation of our offence agents (attackers) can be found in the following link:
 
-  - [Offence Agent in A Star Search](https://github.com/Ma-Yuyao/STEP-Written-Communications/AI-Method-1-A-Star-Search#offence)
+  - [Offence Agent in A Star Search](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-1-A-Star-Search#offence)
 
-- [Offence Agent in Approximate Q Learning](https://github.com/Ma-Yuyao/STEP-Written-Communications/AI-Method-2-Approximate-Q_Learning#offence) -->
+- [Offence Agent in Approximate Q Learning](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-2-Approximate-Q_Learning#offence)
 
 ## Defence
 
 The biggest challenge for our defence agent is the observation limit. If we can only observe the enemy invaders within a distance of 5 and the invader tries to go back home immediately when it can observe our defender, we may never be able to catch and eat the invader.
 
-<!-- The implementation of our defence agents (defenders) can be found in the following link: -->
+The implementation of our defence agents (defenders) can be found in the following link:
 
-<!-- - [Defence Agent in A Star Search](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-1-A-Star-Search#defence)
+- [Defence Agent in A Star Search](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-1-A-Star-Search#defence)
 
-- [Defence Agent in Approximate Q Learning](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-2-Approximate-Q_Learning#defence) -->
+- [Defence Agent in Approximate Q Learning](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-2-Approximate-Q_Learning#defence)
+
+
+Next Chapter: [AI Method 1 - A Star Search](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-1-A-Star-Search)

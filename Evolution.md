@@ -32,8 +32,6 @@
 
 Date: October 1st. 
 
-<!-- Source File: [approach1-AStartOnly.py](https://github.com/Ma-Yuyao/STEP-Written-Communications/blob/master/approach1-AStartOnly.py) -->
-
 ### Demo
 *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.*
 
@@ -135,8 +133,6 @@ Date: October 9th.
 
 Date: October 12th. 
 
-<!-- Source File: [approach2-AStartandApproxQlearning.py](https://github.com/COMP90054-classroom/contest-tang/blob/master/approach2-AStartandApproxQlearning.py) -->
-
 ### Demo
 *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.*
 
@@ -184,8 +180,6 @@ Date: October 12th.
 
 Date: October 21st. 
 
-<!-- Source File: [myTeam.py](https://github.com/COMP90054-classroom/contest-tang/blob/master/myTeam.py) -->
-
 ### Demo
 *Our team is <font color=red>red</font>, and the enemy is <font color=blue>blue</font>.*
 
@@ -231,3 +225,6 @@ The approximate Q learning algorithm is more generally applicable to different l
 - Train more times using different layouts. Try to **improve the stability** of performance.
 - The current features and corresponding weights in Approximate Q learning need to continue to be optimized to find the best parameters.
 - Figure out how to achieve **'mutual assistance'** between our two agents. For example, when one of our offensive agents is in danger (such as being surrounded by 2 enemy defenders), another offensive agent chooses to eat capsules to help it out.
+
+
+Next chapter:[Performance and Analysis of Different Approaches](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/Performance-and-Analysis)
