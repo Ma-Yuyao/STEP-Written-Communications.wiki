@@ -107,3 +107,6 @@ Moreover, the competition results of the current agent design are highly uncerta
 | **Approximate Q learning** | The approximate Q learning algorithm is more generally applicable to different layouts. We do not need to formulate a fixed set of strategies as in the A star search algorithm. | Approximate Q learning Algorithm implementation is much more complicated. Besides, the setting of features and corresponding weights is not easy, which needs time to train  |
 | | Approximate Q learning allows us to define different features to make agents fit various complex scenarios | When using Approximate Q learning, debugging is not simple: As there are many features in Approximate Q learning which affect each other. When a problem/unexpected action occurs, it is more difficult to find and fix the problem.|
 A Star Search and Approximate Q learning | Approximate Q learning gives Agent the ability to handle complex environments. A Star finds the shortest path home| When the two algorithms switch, the agent sometimes shows a **conflict**, which makes some unexpected actions appear. So we have to give up the A Star algorithm and only use Approximate Q learning|
+
+
+*Next chapter:[Conclusions and Reflections](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/Conclusions-and-Reflections)*
