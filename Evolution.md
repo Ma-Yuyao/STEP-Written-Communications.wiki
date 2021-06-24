@@ -227,4 +227,4 @@ The approximate Q learning algorithm is more generally applicable to different l
 - Figure out how to achieve **'mutual assistance'** between our two agents. For example, when one of our offensive agents is in danger (such as being surrounded by 2 enemy defenders), another offensive agent chooses to eat capsules to help it out.
 
 
-Next chapter:[Performance and Analysis of Different Approaches](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/Performance-and-Analysis)
+*Next chapter:[Performance and Analysis of Different Approaches](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/Performance-and-Analysis)*

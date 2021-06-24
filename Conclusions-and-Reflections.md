@@ -19,4 +19,4 @@ In terms of teamwork, we have learned how to allocate tasks and collaborate effi
 
 All in all, this interesting project brings us many insights and experiences.  These all will become our precious memories.
 
-Next chapter: [Conclusions and Reflections](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/Conclusions-and-Reflections)
+*Next chapter: [Conclusions and Reflections](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/Conclusions-and-Reflections)*

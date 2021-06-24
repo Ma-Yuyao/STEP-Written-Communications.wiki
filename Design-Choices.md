@@ -54,4 +54,4 @@ The implementation of our defence agents (defenders) can be found in the followi
 - [Defence Agent in Approximate Q Learning](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-2-Approximate-Q_Learning#defence)
 
 
-Next Chapter: [AI Method 1 - A Star Search](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-1-A-Star-Search)
+*Next Chapter: [AI Method 1 - A Star Search](https://github.com/Ma-Yuyao/STEP-Written-Communications/wiki/AI-Method-1-A-Star-Search)*
